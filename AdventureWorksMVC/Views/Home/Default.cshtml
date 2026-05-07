@@ -1,4 +1,4 @@
-﻿<script src="~/js/Default.js"></script>
+<script src="~/js/Default.js"></script>
 @{
     ViewBag.Title = "Legacy Cycles";
     Layout = "~/Views/Shared/_SiteLayout.cshtml";
@@ -7,6 +7,6 @@
 <div id="homepage" class="">
     @ViewBag.ErrMsg
     <div class="content-mid">
-        @{Html.RenderAction("ContentLayout", "SiteLayout");}
+        @await Html.PartialAsync("~/Views/SiteLayout/ContentLayout.cshtml")
     </div>
 </div>

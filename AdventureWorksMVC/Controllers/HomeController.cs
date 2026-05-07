@@ -1,6 +1,7 @@
-﻿using System;
-using System.Web.Mvc;
+using System;
 using System.Web.Security;
+using Microsoft.AspNetCore.Mvc;
+
 
 namespace AdventureWorks.Controllers
 {

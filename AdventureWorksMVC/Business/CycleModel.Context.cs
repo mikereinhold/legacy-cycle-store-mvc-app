@@ -10,19 +10,21 @@
 namespace AdventureWorks.Business
 {
     using System;
-    using System.Data.Entity;
-    using System.Data.Entity.Infrastructure;
+    using Microsoft.EntityFrameworkCore;
     
     public partial class CYCLE_STOREEntities : DbContext
     {
-        public CYCLE_STOREEntities()
-            : base("name=CYCLE_STOREEntities")
+        public CYCLE_STOREEntities(DbContextOptions<CYCLE_STOREEntities> options)
+            : base(options)
         {
         }
     
-        protected override void OnModelCreating(DbModelBuilder modelBuilder)
+        public CYCLE_STOREEntities() : base()
         {
-            throw new UnintentionalCodeFirstException();
+        }
+    
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
         }
     
         public DbSet<Product> Products { get; set; }

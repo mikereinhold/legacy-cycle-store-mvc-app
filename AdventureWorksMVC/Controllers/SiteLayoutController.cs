@@ -1,15 +1,14 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web;
-using System.Web.Mvc;
 
 
 using AdventureWorks.Models;
 using AdventureWorks.Business;
-using System.Web.UI.HtmlControls;
 using System.IO;
-using System.Web.UI;
+using Microsoft.AspNetCore.Mvc;
+
 
 
 
@@ -19,7 +18,7 @@ namespace AdventureWorks.Controllers
     {
         public ActionResult HeaderLayout()
         {
-            SiteLayoutModel Header = new SiteLayoutModel();           
+            SiteLayoutModel Header = new SiteLayoutModel();
             return View(Header);
         }
 
